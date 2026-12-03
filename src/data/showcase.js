@@ -146,4 +146,67 @@ export const showcaseItems = [
     repoUrl: 'https://github.com/AshenRuvinda/3Dwebsite',
     lastUpdated: 'Nov 2026',
   },
+    {
+    id: 4, // Update with your next project ID
+    title: 'BRM Clothing — Architectural Streetwear E-Commerce Platform',
+    subtitle: 'Full-Stack Streetwear Storefront, Multi-Gateway Checkout & Real-Time Admin Matrix',
+    status: 'Completed', // or 'In Active Development'
+    progress: 100,
+    category: 'Full-Stack E-Commerce Web App',
+    featured: true,
+    thumbnail: '/images/brm-hero-dark.png',
+    videoUrl: '/videos/brm-clothing-demo.mp4',
+    gallery: [
+      '/images/brm-hero-dark.png',
+      '/images/brm-hero-light.png',
+    ],
+    tags: [
+      'Next.js 14',
+      'React 18',
+      'Express 5',
+      'MongoDB',
+      'Stripe Elements',
+      'Tailwind CSS',
+      'Framer Motion',
+      'Zustand',
+      'Recharts',
+      'jsPDF',
+    ],
+    description:
+      'A full-stack architectural streetwear e-commerce platform and operator control dashboard built for the Sri Lankan market. Features multi-variant garment exploration, embedded Stripe card payments, BNPL installment options (Koko & Mintpay), automated PDF invoice generation, and real-time inventory streaming.',
+    overview:
+      'BRM Clothing pairs an editorial dark/light storefront in Next.js 14 with a dedicated Express 5 and MongoDB backend. Customers can browse limited drops and collections, switch product colorways and sizing matrices dynamically, track shipments live, and download branded PDF receipts. On the operations side, administrators get a real-time analytics dashboard powered by Server-Sent Events (SSE), batch product grouping/deletion tools, payment gateway toggles, and atomic stock management.',
+    architecture: [
+      {
+        title: 'Decoupled Next.js 14 & Express 5 Architecture',
+        detail:
+          'App Router storefront backed by a dedicated REST API server using Mongoose ODM, Zustand client cart state, Framer Motion transitions, and Recharts analytics.',
+      },
+      {
+        title: 'Multi-Gateway Payment & Checkout Pipeline',
+        detail:
+          'In-page Stripe Payment Element settlement with cryptographic webhook verification, plus Koko Pay, Mintpay (3-installment BNPL), and Cash on Delivery (COD) configurable dynamically from Admin Settings.',
+      },
+      {
+        title: 'Real-Time Inventory & Atomic Order Fulfillment',
+        detail:
+          'Atomic MongoDB stock reservation preventing overselling, live inventory movement feeds streamed via Server-Sent Events (SSE), and an admin control matrix supporting variant restocking, internal admin product groups, and bulk operations.',
+      },
+      {
+        title: 'Security Hardening & Client-Side PDF Receipts',
+        detail:
+          'Independent server-side price/shipping/coupon recalculation, Helmet security headers, rate limiting, Zod schema validation, JWT/cookie RBAC, and instant branded PDF receipt generation via jsPDF.',
+      },
+    ],
+    highlights: [
+      'Editorial streetwear storefront with dynamic collections, colorway galleries, and dual dark/light themes',
+      'Embedded Stripe card checkout alongside Koko, Mintpay BNPL, and Cash on Delivery with admin toggles',
+      'Live order verification portal (/track-order) and instant branded PDF receipt downloads via jsPDF',
+      'Real-time Admin Dashboard with Recharts metrics, SSE inventory audit streams, and bulk product grouping',
+      'Hardened Express 5 + MongoDB API with Zod validation, rate limiting, sanitization, and atomic stock checks',
+    ],
+    demoUrl: '', // Add your live Vercel / custom domain URL when deployed
+    repoUrl: 'https://github.com/AshenRuvinda/BRM-Clothing',
+    lastUpdated: 'Nov 2026',
+  },
 ];

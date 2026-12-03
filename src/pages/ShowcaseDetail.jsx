@@ -5,6 +5,7 @@ const statusBadgeStyles = {
   'In Active Development': 'bg-[#fff8c5] text-[#9a6700] border-[#d4a72c]',
   'Beta Testing': 'bg-[#ddf4ff] text-[#0969da] border-[#54aeff]',
   'Shipped': 'bg-[#dafbe1] text-[#1a7f37] border-[#4ac26b]',
+  'Completed': 'bg-[#dafbe1] text-[#1a7f37] border-[#4ac26b]',
   'Concept / Prototype': 'bg-[#fbefff] text-[#8250df] border-[#c297ff]',
 };
 
